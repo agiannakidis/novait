@@ -1,0 +1,14 @@
+=== SNAPSHOT ===
+Sun Aug 31 07:58:58 PM UTC 2025
+=== OS ===
+Linux Ubuntu-2404-noble-amd64-base 6.8.0-78-generic #78-Ubuntu SMP PREEMPT_DYNAMIC Tue Aug 12 11:34:18 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+=== Node ===
+v22.19.0
+=== pnpm ===
+10.15.0
+=== Docker ===
+Docker version 28.3.3, build 980b856
+Docker Compose version v2.39.1
+=== App package.json (name/version) ===
+  "name": "app",
+  "version": "0.0.0",

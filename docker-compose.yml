@@ -1,0 +1,10 @@
+services:
+  web:
+    image: caddy:2-alpine
+    container_name: novait_web
+    volumes:
+      - ./app/dist:/srv:ro
+      - ./caddy/Caddyfile:/etc/caddy/Caddyfile:ro
+    ports:
+      - "80:80"
+    restart: unless-stopped

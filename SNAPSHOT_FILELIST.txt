@@ -1,0 +1,13 @@
+docker-compose.yml
+caddy/Caddyfile
+.env (если есть)
+
+app/index.html
+app/public/            (картинки, favicon и т.д.)
+app/src/               (включая App.jsx)
+app/dist/              (готовый билд)
+app/package.json
+app/pnpm-lock.yaml
+app/vite.config.*      (если есть)
+app/tailwind.config.*  (если есть)
+app/postcss.config.*   (если есть)
